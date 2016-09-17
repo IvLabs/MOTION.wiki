@@ -1,6 +1,6 @@
 ** MINUTES OF MEET ** 17/09/2016
-1. Try sending data at 50Hz to the motor.
-2. Don't take feedback for now.
+* Try sending data at 50Hz to the motor.
+* Don't take feedback for now.
 3. Git started.
 4. no. of rows in excel sheet according to freq. (clarify!)
 5. fix meetings(scrum stand up) three times a week.
