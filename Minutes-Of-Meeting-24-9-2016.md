@@ -1,4 +1,4 @@
-##****Minutes Of MEETING:
+##Minutes Of MEETING:
 The selection criteria of projects. They should satisfy atleast one of the requirements:
 * Win an international competition
 * A patent
@@ -12,7 +12,7 @@ The selection criteria of projects. They should satisfy atleast one of the requi
 * Next meet on 25/9/2016 night or 26/9/2016 morning, exact time yet to be decided.
 * Anyone who is working in lab,will work on one of the action items.
 
-****ACTION ITEMS 
+##ACTION ITEMS 
 * update github repository such that anyone is able to open up the repository, clone it and open read me and just compile it
 * Pick favourite project integration tool for github and update todos
 * automate regression test of connectors (run it for a minute at some frequency, disturb the wires like by twisting)
