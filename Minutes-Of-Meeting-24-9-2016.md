@@ -19,7 +19,7 @@ The selection criteria of projects. They should satisfy atleast one of the requi
 * Pick favourite project integration tool for github and update todos ( https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fintegrations%2Ffeature%2Fproject-management&sa=D&sntz=1&usg=AFQjCNFfdjf0YV63wkwMGgSd2qg-LO5k0w )
 * automate regression test of connectors (run it for a minute at some frequency, disturb the wires like by twisting)
 * update and resolve the issues on github and assign each issue to one person
-..* Motor shows red lights
+..*. Motor shows red lights
 ..* circuit should be soldered
 ..* response of the motors is not repeatable across different trials
 ..* lipo battery connector is broken
