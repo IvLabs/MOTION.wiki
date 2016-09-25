@@ -11,6 +11,8 @@ The selection criteria of projects. They should satisfy atleast one of the requi
 * Everything should be communicated.
 * Next meet on 25/9/2016 night or 26/9/2016 morning, exact time yet to be decided.
 * Anyone who is working in lab,will work on one of the action items.
+* practice pair programming 
+* Tell second years about github
 
 ##ACTION ITEMS 
 * update github repository such that anyone is able to open up the repository, clone it and open read me and just compile it
