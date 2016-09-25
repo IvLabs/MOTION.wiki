@@ -15,7 +15,7 @@ The selection criteria of projects. They should satisfy atleast one of the requi
 * Tell second years about github
 
 ##ACTION ITEMS 
-* update github repository such that anyone is able to open up the repository, clone it and open read me and just compile it
+1) update github repository such that anyone is able to open up the repository, clone it and open read me and just compile it
 * Pick favourite project integration tool for github and update todos ( https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fintegrations%2Ffeature%2Fproject-management&sa=D&sntz=1&usg=AFQjCNFfdjf0YV63wkwMGgSd2qg-LO5k0w )
 * automate regression test of connectors (run it for a minute at some frequency, disturb the wires like by twisting)
 * update and resolve the issues on github and assign each issue to one person
