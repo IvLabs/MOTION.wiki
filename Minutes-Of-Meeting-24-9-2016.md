@@ -15,17 +15,17 @@ The selection criteria of projects. They should satisfy atleast one of the requi
 * Tell second years about github
 
 ##ACTION ITEMS 
-* update github repository such that anyone is able to open up the repository, clone it and open read me and just compile it
+* **Sapan** - update github repository such that anyone is able to open up the repository, clone it and open read me and just compile it
 * Pick favourite project integration tool for github and update todos ( https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fintegrations%2Ffeature%2Fproject-management&sa=D&sntz=1&usg=AFQjCNFfdjf0YV63wkwMGgSd2qg-LO5k0w )
 * automate regression test of connectors (run it for a minute at some frequency, disturb the wires like by twisting)
 * update and resolve the issues on github and assign each issue to one person
        ..1. Motor shows red lights
        ..2. circuit should be soldered
        ..3. response of the motors is not repeatable across different trials
-       ..4. lipo battery connector is broken
-       ..5. Generate all the joint angles from the 3D inverted pendulum model
+       ..4. lipo battery connector is broken - Solved
+  ** Sapan**--    ..5. Generate all the joint angles from the 3D inverted pendulum model
 * Reformat and update notes of all meetings
-* Table for hyperlinks of the meeting videos with dates --- one wiki page for this 
+* **Sapan** --Table for hyperlinks of the meeting videos with dates --- one wiki page for this 
 * Implement walking using new architecture
 * Update the action items from the previous minutes of meeting
 * Press Ctrl+Shift+F4 in Ubuntu  and check if it goes into X-server
