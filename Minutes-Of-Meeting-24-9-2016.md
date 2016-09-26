@@ -23,7 +23,8 @@ The selection criteria of projects. They should satisfy atleast one of the requi
        ..2. circuit should be soldered
        ..3. response of the motors is not repeatable across different trials
        ..4. lipo battery connector is broken - Solved
-  ** Sapan**--    ..5. Generate all the joint angles from the 3D inverted pendulum model
+
+  ** Sapan**--5. Generate all the joint angles from the 3D inverted pendulum model
 * Reformat and update notes of all meetings
 * **Sapan** --Table for hyperlinks of the meeting videos with dates --- one wiki page for this 
 * Implement walking using new architecture
