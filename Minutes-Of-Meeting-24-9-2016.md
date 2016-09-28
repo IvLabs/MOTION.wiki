@@ -26,7 +26,7 @@ The selection criteria of projects. They should satisfy atleast one of the requi
 
   ** Sapan**--5. Generate all the joint angles from the 3D inverted pendulum model
 * Reformat and update notes of all meetings
-* **Sapan** --Table for hyperlinks of the meeting videos with dates --- one wiki page for this 
+* **Solved** **Sapan** --Table for hyperlinks of the meeting videos with dates --- one wiki page for this 
 * Implement walking using new architecture
 * Update the action items from the previous minutes of meeting
 * Press Ctrl+Shift+F4 in Ubuntu  and check if it goes into X-server
