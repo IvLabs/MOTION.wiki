@@ -11,6 +11,7 @@
 * It was probably a software issue. Check it out with py script!
 * use old connectors which were apparently not working and run the robot.
 * Keep a log of errors.
+
 ## ACTION ITEMS
 * Try x-server. Google it. Ubuntu without GUI.
 * check if the loop is running at 50Hz.
