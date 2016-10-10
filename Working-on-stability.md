@@ -8,7 +8,7 @@
 * generally torque control motors are used. we use posi controlled ones
 * todo-univ of texas course-week 10 waking
 * each person should have their own branches. If it works, push it on master.
-*change present connectors with the old ones and check if there are errors.
+* change present connectors with the old ones and check if there are errors.
 * to go into x-server: ctrl-alt-f4 and to get out of it $sudo restart lightdm
 
 
